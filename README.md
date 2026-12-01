@@ -1,4 +1,6 @@
 [![make.fun](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73.svg)](https://make.fun/c/u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![rank](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/berkahmuse/solana-oneliner-berkahmuse/rank.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![reward](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/berkahmuse/solana-oneliner-berkahmuse/reward.svg)](https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-the-solana-one-liner-open-d06f1b73)
 
 # Solana One-Liner — @berkahmuse
 
